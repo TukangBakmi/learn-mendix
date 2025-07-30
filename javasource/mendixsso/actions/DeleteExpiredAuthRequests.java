@@ -12,13 +12,13 @@ package mendixsso.actions;
 import com.mendix.core.Core;
 import com.mendix.logging.ILogNode;
 import com.mendix.systemwideinterfaces.core.IContext;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.utils.StaleDBObjectCleaner;
 import mendixsso.proxies.AuthRequest;
 import mendixsso.proxies.constants.Constants;
 import java.time.Instant;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
-public class DeleteExpiredAuthRequests extends CustomJavaAction<java.lang.Boolean>
+public class DeleteExpiredAuthRequests extends UserAction<java.lang.Boolean>
 {
 	private final java.lang.Boolean removeAll;
 

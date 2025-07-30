@@ -1,1 +1,84 @@
 @import "custom-variables";
+
+/* FAB Container */
+.fab-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    width: fit-content;
+    height: fit-content;
+    border-radius: 50%;
+    padding: 1.2rem;
+    border: none;
+    cursor: pointer;
+    background-color: green;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Hover Label */
+.fab-label {
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    opacity: 0;
+    max-width: 0;
+    transform: translateX(10px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none;
+}
+
+.fab-container:hover {
+    border-radius: 12px;
+    transform: scale(1.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+.fab-container:hover .fab-label {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 1;
+    max-width: 200px;
+    transform: translateX(0);
+}
+
+.fab-container:active {
+    transform: scale(0.95);
+}
+
+/* Plus Icon */
+.fab-icon {
+    transition: transform 0.2s ease;
+}
+
+.fab-icon, fab-icon:hover {
+    color: white !important;
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.fab-container:hover .fab-icon {
+    transform: rotate(90deg);
+}
+
+/* Ripple effect */
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(0);
+    animation: ripple-animation 0.6s linear;
+}
+
+@keyframes ripple-animation {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}

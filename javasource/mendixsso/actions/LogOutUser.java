@@ -10,10 +10,10 @@
 package mendixsso.actions;
 
 import com.mendix.systemwideinterfaces.core.IContext;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.SessionManager;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
-public class LogOutUser extends CustomJavaAction<java.lang.Boolean>
+public class LogOutUser extends UserAction<java.lang.Boolean>
 {
 	private final java.lang.String uuid;
 

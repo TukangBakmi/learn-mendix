@@ -10,10 +10,10 @@
 package mendixsso.actions;
 
 import com.mendix.systemwideinterfaces.core.IContext;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.ConfigurationManager;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
-public class LoadBooleanValueFromEnvOrDefault extends CustomJavaAction<java.lang.Boolean>
+public class LoadBooleanValueFromEnvOrDefault extends UserAction<java.lang.Boolean>
 {
 	private final java.lang.String envVarName;
 	private final java.lang.Boolean defaultvalue;

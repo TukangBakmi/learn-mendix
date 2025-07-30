@@ -11,10 +11,10 @@ package mendixsso.actions;
 
 import com.mendix.core.Core;
 import com.mendix.systemwideinterfaces.core.IContext;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.handlers.OpenIDHandler;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
-public class StartSignOnServlet extends CustomJavaAction<java.lang.Boolean>
+public class StartSignOnServlet extends UserAction<java.lang.Boolean>
 {
 	public StartSignOnServlet(IContext context)
 	{

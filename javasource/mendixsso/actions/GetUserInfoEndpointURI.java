@@ -11,11 +11,11 @@ package mendixsso.actions;
 
 import com.mendix.core.Core;
 import com.mendix.systemwideinterfaces.core.IContext;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.oidp.IdentityProviderMetaDataCache;
 import mendixsso.proxies.constants.Constants;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
-public class GetUserInfoEndpointURI extends CustomJavaAction<java.lang.String>
+public class GetUserInfoEndpointURI extends UserAction<java.lang.String>
 {
 	public GetUserInfoEndpointURI(IContext context)
 	{

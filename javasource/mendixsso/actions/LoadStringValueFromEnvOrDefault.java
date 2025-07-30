@@ -10,10 +10,10 @@
 package mendixsso.actions;
 
 import com.mendix.systemwideinterfaces.core.IContext;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.ConfigurationManager;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
-public class LoadStringValueFromEnvOrDefault extends CustomJavaAction<java.lang.String>
+public class LoadStringValueFromEnvOrDefault extends UserAction<java.lang.String>
 {
 	private final java.lang.String envVarName;
 	private final java.lang.String defaultValue;

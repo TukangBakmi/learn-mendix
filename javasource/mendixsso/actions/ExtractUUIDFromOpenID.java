@@ -10,10 +10,10 @@
 package mendixsso.actions;
 
 import com.mendix.systemwideinterfaces.core.IContext;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.utils.OpenIDUtils;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
-public class ExtractUUIDFromOpenID extends CustomJavaAction<java.lang.String>
+public class ExtractUUIDFromOpenID extends UserAction<java.lang.String>
 {
 	private final java.lang.String openId;
 

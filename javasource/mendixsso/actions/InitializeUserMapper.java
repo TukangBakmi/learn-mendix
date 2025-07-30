@@ -10,10 +10,10 @@
 package mendixsso.actions;
 
 import com.mendix.systemwideinterfaces.core.IContext;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.UserMapper;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
-public class InitializeUserMapper extends CustomJavaAction<java.lang.Boolean>
+public class InitializeUserMapper extends UserAction<java.lang.Boolean>
 {
 	private final java.lang.String createUserMicroflow;
 	private final java.lang.String updateUserMicroflow;

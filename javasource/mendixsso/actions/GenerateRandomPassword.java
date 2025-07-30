@@ -10,13 +10,13 @@
 package mendixsso.actions;
 
 import com.mendix.systemwideinterfaces.core.IContext;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.utils.OpenIDUtils;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
 /**
  * Generate a valid strong random password for Mendix user
  */
-public class GenerateRandomPassword extends CustomJavaAction<java.lang.String>
+public class GenerateRandomPassword extends UserAction<java.lang.String>
 {
 	private final java.lang.Long length;
 

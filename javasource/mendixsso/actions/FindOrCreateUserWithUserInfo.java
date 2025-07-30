@@ -13,15 +13,15 @@ import com.mendix.core.Core;
 import com.mendix.logging.ILogNode;
 import com.mendix.systemwideinterfaces.core.IContext;
 import com.mendix.systemwideinterfaces.core.IMendixObject;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.UserManager;
 import mendixsso.implementation.utils.ForeignIdentityUtils;
 import mendixsso.implementation.utils.OpenIDUtils;
 import mendixsso.implementation.utils.UserProfileUtils;
 import mendixsso.proxies.UserProfile;
 import mendixsso.proxies.constants.Constants;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
-public class FindOrCreateUserWithUserInfo extends CustomJavaAction<IMendixObject>
+public class FindOrCreateUserWithUserInfo extends UserAction<IMendixObject>
 {
 	private final java.lang.String UserInfoJSON;
 

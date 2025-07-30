@@ -14,26 +14,27 @@ export const deviceWidth = width;
 //
 // Brand Style
 let brand = {
-    primary: "#264AE5",
-    success: "#3CB33D",
-    warning: "#ECA51C",
-    danger: "#E33F4E",
-    info: "#0086D9",
-    primaryLight: "#F3F5FF",
-    successLight: "#F1FCF1",
-    warningLight: "#FFF9E6",
-    dangerLight: "#FFEEF0",
-    infoLight: "#ECF9FF"
+    primary: "#1E3A8A",        // Deep blue (trustworthy)
+    success: "#10B981",        // Green (growth/profit)
+    warning: "#F59E0B",        // Amber (caution)
+    danger: "#EF4444",         // Red (loss)
+    info: "#3B82F6",           // Blue (info)
+    primaryLight: "#E0E7FF",   // Light blue for backgrounds
+    successLight: "#D1FAE5",   // Light green
+    warningLight: "#FEF3C7",   // Light amber
+    dangerLight: "#FEE2E2",    // Light red
+    infoLight: "#DBEAFE"       // Light blue
 };
 brand = merge(brand, custom.brand || {});
 //
 // Background colors
 const backgroundDefaults = {
-    primaryLight: "#FFF",
-    primaryDark: "#0A1325",
-    secondaryLight: "#F8F8F8",
-    secondaryDark: "#161F30"
+    primaryLight: "#FFFFFF",   // Clean white
+    primaryDark: "#0F172A",    // Deep navy (dark mode)
+    secondaryLight: "#F9FAFB", // Very light gray for content
+    secondaryDark: "#1E293B"   // Dark gray-blue for dark mode
 };
+
 let background = {
     primary: custom.darkMode ? backgroundDefaults.primaryDark : backgroundDefaults.primaryLight,
     secondary: custom.darkMode ? backgroundDefaults.secondaryDark : backgroundDefaults.secondaryLight,

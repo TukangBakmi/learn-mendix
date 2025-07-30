@@ -11,11 +11,11 @@ package mendixsso.actions;
 
 import com.mendix.systemwideinterfaces.core.IContext;
 import com.mendix.systemwideinterfaces.core.IMendixObject;
-import com.mendix.webui.CustomJavaAction;
 import mendixsso.implementation.utils.UserProfileUtils;
 import mendixsso.proxies.UserProfile;
+import com.mendix.systemwideinterfaces.core.UserAction;
 
-public class GetUserProfileFromUserInfoJSON extends CustomJavaAction<IMendixObject>
+public class GetUserProfileFromUserInfoJSON extends UserAction<IMendixObject>
 {
 	private final java.lang.String userInfoJSON;
 

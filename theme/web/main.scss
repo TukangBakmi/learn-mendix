@@ -1,5 +1,21 @@
 @import "custom-variables";
 
+.bg-light-green {
+    background-color: #f4fff4;
+}
+
+.bg-light-red {
+    background-color: #fff4f4;
+}
+
+.mx-icon-calendar {
+    font-family: "Glyphicons Halflings";
+}
+
+.mx-icon-calendar:before {
+    content: "\e109";
+}
+
 /* FAB Container */
 .fab-container {
     position: fixed;

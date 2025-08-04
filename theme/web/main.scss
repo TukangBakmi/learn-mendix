@@ -8,12 +8,13 @@
     background-color: #fff4f4;
 }
 
-.mx-icon-calendar {
-    font-family: "Glyphicons Halflings";
+.swal2-popup.swal2-toast .swal2-title {
+    font-size: 1.4em !important;
+    font-weight: bolder !important;
 }
 
-.mx-icon-calendar:before {
-    content: "\e109";
+.mx-name-layoutGrid2 .row {
+  margin: 0 !important;
 }
 
 /* FAB Container */

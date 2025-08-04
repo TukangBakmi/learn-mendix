@@ -24,10 +24,10 @@ $gray-lighter: #f8f8f8 !default;
 
 //== Step 1: Brand Colors
 $brand-default: $gray-primary !default;
-$brand-primary: #1E3A8A !default;
-$brand-success: #10B981 !default;
-$brand-warning: #F59E0B !default;
-$brand-danger: #EF4444 !default;
+$brand-primary: #264ae5 !default;
+$brand-success: #3cb33d !default;
+$brand-warning: #eca51c !default;
+$brand-danger: #e33f4e !default;
 
 $brand-logo: false !default;
 $brand-logo-height: 26px !default;
@@ -37,7 +37,7 @@ $brand-logo-width: 26px !default; // Only used for CSS brand logo
 
 // Default Font Size & Color
 $font-size-default: 14px !default;
-$font-color-default: #c5c5c5 !default;
+$font-color-default: #6c717e !default;
 
 // Global Border Color
 $border-color-default: #ced0d3 !default;
@@ -79,7 +79,7 @@ $link-hover-color: darken($link-color, 15%) !default;
 //## Change your font family, weight, line-height, headings and more (used in components/typography)
 
 // Font Family Import (Used for google font plugin in theme creater)
-$font-family-import: "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" !default;
+$font-family-import: "resources/fonts/open-sans/open-sans.css" !default;
 
 // Font Family / False = fallback from Bootstrap (Helvetica Neue)
 $font-family-base: "Open Sans", sans-serif !default;
